@@ -1,6 +1,6 @@
 {
 	"name": "Java",
-	"image": "mcr.microsoft.com/devcontainers/java:3-17@sha256:fb77bb58507b7bf6ba9e03f935fd2422608fcf55bfb0aefcc5fdb2fc50eca6e8",
+	"image": "mcr.microsoft.com/devcontainers/java:3-17@sha256:0ca496787387b3fa5957a9e596d7eee77808d98081e62bd02e468ea9f4c9f377",
 	"features": {
 		"ghcr.io/devcontainers/features/java:1@sha256:61a839211feda1e2a1f10646648a948e733e4d98d770f3a4b6698a3c5fc92abe": {
 			"version": "17",
